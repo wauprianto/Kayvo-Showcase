@@ -16,4 +16,4 @@ An example month has income of IDR 5,000,000 and expenses of IDR 3,200,000. A fo
 ## Interpretation
 A monthly summary distinguishes actual cash flow from a remaining category budget. Recorded transactions should be checked for duplicates, transfers and missing obligations before interpreting results. Future scheduled expenses and outstanding obligations may affect available cash; a positive cash flow figure alone does not establish affordability.
 
-[Return to NexaFinance showcase](README.md)
+[Return to Kayvo showcase](README.md)
